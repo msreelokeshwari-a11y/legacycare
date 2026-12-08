@@ -1,0 +1,575 @@
+{
+  "users": [
+    {
+      "id": "user-planner-1",
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@legacycare.demo",
+      "password": "demo123",
+      "role": "planner",
+      "phone": "+91 98201 44210",
+      "createdAt": "2026-11-12T09:00:00.000Z"
+    },
+    {
+      "id": "user-planner-2",
+      "name": "David Chen",
+      "email": "david.chen@legacycare.demo",
+      "password": "demo123",
+      "role": "planner",
+      "phone": "+91 98450 31892",
+      "createdAt": "2026-11-18T11:30:00.000Z"
+    },
+    {
+      "id": "user-nominee-1",
+      "name": "Rohan Sharma",
+      "email": "rohan.sharma@family.demo",
+      "password": "demo123",
+      "role": "nominee",
+      "phone": "+91 98204 77812",
+      "createdAt": "2026-11-12T09:15:00.000Z"
+    },
+    {
+      "id": "user-provider-1",
+      "name": "Meera Krishnan",
+      "email": "care@shantimemorial.demo",
+      "password": "demo123",
+      "role": "provider",
+      "phone": "+91 80 4120 9900",
+      "providerId": "prov-1",
+      "createdAt": "2026-10-05T08:00:00.000Z"
+    },
+    {
+      "id": "user-admin-1",
+      "name": "Dr. Kavita Nair",
+      "email": "admin@legacycare.demo",
+      "password": "demo123",
+      "role": "admin",
+      "phone": "+91 99001 11200",
+      "createdAt": "2026-09-20T07:00:00.000Z"
+    }
+  ],
+  "rituals": [
+    {
+      "id": "rit-hindu",
+      "name": "Hindu",
+      "description": "Traditional Antyesti rites guided by Vedic hymns, sacred fire, tulsi & sandalwood offerings, and 13-day remembrance.",
+      "defaultCustoms": "White attire preferred; Ganga jal and tulsi leaves prepared; chanting of Bhagavad Gita Chapter 2 & Gayatri Mantra.",
+      "defaultChecklist": [
+        "Obtain medical certificate of cause of death & municipal NOC",
+        "Contact assigned Pandit / Vedic priest and confirm auspicious timing",
+        "Coordinate with verified Funeral Agency for antim sanskar kit & wooden bier",
+        "Arrange hearse transport to designated crematorium / electric pyre",
+        "Prepare white cotton cloth, sandalwood, ghee, and marigold garlands",
+        "Schedule Asthi Visarjan & 13th-day Terahvin prayer gathering"
+      ],
+      "active": true
+    },
+    {
+      "id": "rit-christian",
+      "name": "Christian",
+      "description": "Dignified funeral service or Requiem Mass with scripture readings, hymns, eulogy, and committal at church or cemetery.",
+      "defaultCustoms": "Somber formal attire; printed order of service booklet; floral cross arrangement and candle lighting.",
+      "defaultChecklist": [
+        "Obtain death certificate and burial/cremation permit",
+        "Confirm chapel or parish availability with officiating Pastor / Priest",
+        "Coordinate Funeral Agency for casket preparation and viewing parlor",
+        "Share selected hymns, scripture verses, and eulogy speaker list",
+        "Arrange funeral coach and family limousine transportation",
+        "Organize post-committal fellowship / memorial tea"
+      ],
+      "active": true
+    },
+    {
+      "id": "rit-islamic",
+      "name": "Islamic",
+      "description": "Prompt, modest Janazah rites honoring Ghusl (ritual washing), Kafan (white shroud), Salat al-Janazah, and earth burial.",
+      "defaultCustoms": "Burial within 24 hours where feasible; simple white kafan; no elaborate floral wreaths; quiet recitation of Surah Yasin.",
+      "defaultChecklist": [
+        "Secure urgent medical release and local municipal burial authorization",
+        "Notify Mosque Imam and arrange Ghusl & Kafan volunteers",
+        "Confirm cemetery plot alignment (Qibla direction) via Janazah guild",
+        "Coordinate immediate hearses/shroud transport from hospital or home",
+        "Communicate Janazah prayer time to extended family and community",
+        "Arrange simple post-burial Dua and Sadaqah Jariyah donations"
+      ],
+      "active": true
+    },
+    {
+      "id": "rit-sikh",
+      "name": "Sikh",
+      "description": "Antam Sanskar centered on acceptance of Hukam, Kirtan Sohila, Ardas, cremation, and Bhog / Akhand Path.",
+      "defaultCustoms": "Modest white attire and head coverings for all guests; Karah Parshad prepared; continuous recitation of Sukhmani Sahib.",
+      "defaultChecklist": [
+        "Complete hospital/municipal death registration and cremation booking",
+        "Contact Gurdwara Granthi and Ragis for Kirtan & Ardas",
+        "Prepare clean white shroud and floral petals via Funeral Agency",
+        "Arrange respectful transport to crematorium with family escort",
+        "Coordinate Langar and Bhog ceremony dates at Gurdwara Sahib",
+        "Arrange Asthi immersion at Kiratpur Sahib or designated river"
+      ],
+      "active": true
+    },
+    {
+      "id": "rit-secular",
+      "name": "Secular / Non-religious",
+      "description": "Personalized celebration of life honoring memories, readings, favorite music, and eco-conscious memorial choices.",
+      "defaultCustoms": "Warm earth-toned attire; curated photo slideshow and acoustic music; open-mic family tributes.",
+      "defaultChecklist": [
+        "Obtain legal death certificate and disposition permits",
+        "Confirm Celebrant or family facilitator and memorial venue booking",
+        "Coordinate eco-friendly cremation or green burial provider",
+        "Prepare curated playlist, tribute video, and memory cards",
+        "Arrange family shuttle / hearse transfer and natural foliage decor",
+        "Distribute digital memorial link and charity donation instructions"
+      ],
+      "active": true
+    }
+  ],
+  "providers": [
+    {
+      "id": "prov-1",
+      "name": "Shanti Memorial Services",
+      "category": "Funeral Agency",
+      "city": "Bengaluru",
+      "contactPerson": "Meera Krishnan",
+      "phone": "+91 80 4120 9900",
+      "email": "care@shantimemorial.demo",
+      "address": "42 Indiranagar 12th Main, Bengaluru 560038",
+      "description": "Full-service dignified funeral coordination specializing in Hindu, Sikh, and multi-faith ceremonies with transparent documentation support.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.9,
+      "ownerUserId": "user-provider-1",
+      "createdAt": "2026-09-15T10:00:00.000Z",
+      "services": [
+        {
+          "id": "srv-101",
+          "name": "Complete Antyesti Dignity Package",
+          "description": "End-to-end documentation, freezer box if needed, sacred samagri kit, stretcher bearers, and crematorium slot coordination.",
+          "price": 28000,
+          "unit": "flat package",
+          "available": false
+        },
+        {
+          "id": "srv-102",
+          "name": "Multi-Faith Memorial Coordination",
+          "description": "Venue setup, audio-visual tribute system, memorial seating, and dedicated ceremony coordinator.",
+          "price": 22000,
+          "unit": "per ceremony",
+          "available": true
+        },
+        {
+          "id": "srv-103",
+          "name": "13th-Day Prayer & Asthi Assistance",
+          "description": "Priest liaison, samagri, and river immersion travel guidance.",
+          "price": 11500,
+          "unit": "flat package",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "prov-2",
+      "name": "Grace & Dignity Funeral Care",
+      "category": "Funeral Agency",
+      "city": "Mumbai",
+      "contactPerson": "Thomas D’Souza",
+      "phone": "+91 22 2640 5511",
+      "email": "support@gracedignity.demo",
+      "address": "18 Chapel Road, Bandra West, Mumbai 400050",
+      "description": "Compassionate Christian and Secular funeral directors handling embalming, caskets, chapel bookings, and repatriation paperwork.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.8,
+      "createdAt": "2026-09-22T12:00:00.000Z",
+      "services": [
+        {
+          "id": "srv-201",
+          "name": "Classic Oak Casket & Service Care",
+          "description": "Handcrafted oak casket, parlor visitation, printed liturgy booklets, and parish coordination.",
+          "price": 45000,
+          "unit": "flat package",
+          "available": true
+        },
+        {
+          "id": "srv-202",
+          "name": "Eco-Urn & Celebration of Life Suite",
+          "description": "Biodegradable urn, celebrant coordination, and intimate garden memorial setup.",
+          "price": 24000,
+          "unit": "flat package",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "prov-3",
+      "name": "Serene Journey Hearse & Mobility",
+      "category": "Transportation",
+      "city": "Bengaluru & Pan-India",
+      "contactPerson": "Arjun Deshmukh",
+      "phone": "+91 98801 77400",
+      "email": "dispatch@serenejourney.demo",
+      "address": "7 Residency Road, Bengaluru 560025",
+      "description": "24/7 sanitized air-conditioned hearse vans, glass-view ceremonial vehicles, and family escort coaches.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.9,
+      "createdAt": "2026-10-01T09:30:00.000Z",
+      "services": [
+        {
+          "id": "srv-301",
+          "name": "Dignified Floral Hearse Coach",
+          "description": "Air-conditioned hearse with uniformed attendants, floral rails, and 6-hour local wait time.",
+          "price": 8500,
+          "unit": "per transfer",
+          "available": true
+        },
+        {
+          "id": "srv-302",
+          "name": "Hearse + 12-Seater Family Escort Van",
+          "description": "Synchronized transfer for family members alongside the ceremonial coach.",
+          "price": 14500,
+          "unit": "per ceremony",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "prov-4",
+      "name": "Prana Floral & Mandap Decor",
+      "category": "Flowers & Decor",
+      "city": "Bengaluru",
+      "contactPerson": "Lakshmi Rao",
+      "phone": "+91 97411 88320",
+      "email": "blooms@pranafloral.demo",
+      "address": "104 Jayanagar 4th Block, Bengaluru 560011",
+      "description": "Sustainably sourced jasmine, white lilies, marigold garlands, framed portrait easels, and serene memorial backdrops.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.7,
+      "createdAt": "2026-10-10T14:20:00.000Z",
+      "services": [
+        {
+          "id": "srv-401",
+          "name": "Ivory & Jasmine Portrait Garland Suite",
+          "description": "Fresh white chrysanthemum, jasmine garlands, brass diya pedestals, and framed portrait stand.",
+          "price": 7500,
+          "unit": "per ceremony",
+          "available": true
+        },
+        {
+          "id": "srv-402",
+          "name": "Sage & White Lily Sanctuary Decor",
+          "description": "Minimalist eucalyptus, white lilies, remembrance candle table, and floral tribute baskets.",
+          "price": 12000,
+          "unit": "per ceremony",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "prov-5",
+      "name": "Quiet Meadow Eco Florals",
+      "category": "Flowers & Decor",
+      "city": "Mumbai & Pune",
+      "contactPerson": "Clara Fernandes",
+      "phone": "+91 98212 60900",
+      "email": "hello@quietmeadow.demo",
+      "address": "9 Koregaon Park, Pune 411001",
+      "description": "Zero-plastic biodegradable botanical wreaths, olive branches, and quiet memorial table styling.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.8,
+      "createdAt": "2026-10-15T11:00:00.000Z",
+      "services": [
+        {
+          "id": "srv-501",
+          "name": "Biodegradable Botanical Wreath Set",
+          "description": "Hand-woven willow base with seasonal white blooms and natural linen ribbons.",
+          "price": 6800,
+          "unit": "per arrangement",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "prov-6",
+      "name": "Al-Noor Janazah Guild",
+      "category": "Funeral Agency",
+      "city": "Hyderabad",
+      "contactPerson": "Imran Siddiqui",
+      "phone": "+91 90001 55412",
+      "email": "khidmat@alnoorguild.demo",
+      "address": "22 Banjara Hills Road No. 3, Hyderabad 500034",
+      "description": "Rapid-response Islamic burial support including certified Ghusl attendants, Kafan kits, and cemetery coordination.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.6,
+      "createdAt": "2026-12-02T16:10:00.000Z",
+      "services": [
+        {
+          "id": "srv-601",
+          "name": "Complete Janazah & Kafan Arrangement",
+          "description": "24-hour dispatch for Ghusl, Kafan, mosque liaison, and burial ground assistance.",
+          "price": 15000,
+          "unit": "flat package",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "prov-7",
+      "name": "Lotus Heritage Hearse Co.",
+      "category": "Transportation",
+      "city": "Delhi NCR",
+      "contactPerson": "Harpreet Singh",
+      "phone": "+91 98110 73290",
+      "email": "bookings@lotushearse.demo",
+      "address": "55 Rajouri Garden, New Delhi 110027",
+      "description": "Chilled mortuary vans and decorated ceremonial ambulances operating across Delhi NCR and Punjab.",
+      "verified": true,
+      "status": "Verified",
+      "rating": 4.5,
+      "createdAt": "2026-12-05T09:45:00.000Z",
+      "services": [
+        {
+          "id": "srv-701",
+          "name": "Long-Distance Chilled Transit Van",
+          "description": "Inter-city dignified transport up to 250 km with dual attendants.",
+          "price": 18500,
+          "unit": "per trip",
+          "available": true
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-101",
+      "plannerUserId": "user-planner-1",
+      "status": "Draft",
+      "fullName": "Ananya Sharma",
+      "dateOfBirth": "1958-04-19",
+      "city": "Bengaluru",
+      "preferredLocation": "Wilson Garden Electric Crematorium & Home Prayer Hall, Indiranagar",
+      "dispositionPreference": "Cremation",
+      "emergencyContact": "Rohan Sharma (Son) — +91 98204 77812",
+      "ritualType": "Hindu",
+      "clergyPreference": "Pandit Raghavendra Shastri (Sanskrit & Kannada/Hindi)",
+      "clergyContact": "+91 98451 22019",
+      "musicPreferences": "Soft instrumental flute (Raga Yaman) and M.S. Subbulakshmi Vishnu Sahasranamam recording during visitation.",
+      "prayersAndReadings": "Bhagavad Gita Chapter 2 verses 20–27; Gayatri Mantra; Shanti Path.",
+      "customsAndInstructions": "Keep the gathering peaceful and intimate. Please ask guests to wear simple white or cream attire. Avoid heavy plastic garlands; use fresh jasmine and tulsi only. Donate leftover memorial funds to Sankara Eye Foundation.",
+      "dressCodeOrTheme": "Soft ivory / white traditional attire",
+      "selectedProviders": {
+        "agencyId": "prov-1",
+        "agencyServiceId": "srv-101",
+        "transportId": "prov-3",
+        "transportServiceId": "srv-301",
+        "decorId": "prov-4",
+        "decorServiceId": "srv-401"
+      },
+      "estimatedBudget": 54000,
+      "contingencyAllowance": 10000,
+      "documents": [
+        {
+          "id": "doc-1",
+          "title": "Registered Last Will & Testament (Copy)",
+          "type": "Will / Legal",
+          "urlOrRef": "Bank Locker #204, HDFC Indiranagar / Lawyer: Adv. Rao",
+          "notes": "Original sealed copy rests with Adv. Suresh Rao (+91 98450 90112).",
+          "addedAt": "2026-11-15T10:00:00.000Z"
+        },
+        {
+          "id": "doc-2",
+          "title": "Advance Medical Directive & Organ Donation Card",
+          "type": "Medical Directive",
+          "urlOrRef": "NOTTO Registry ID: KA-44920-SH",
+          "notes": "Registered eye & organ donor; please notify Manipal Hospital team promptly.",
+          "addedAt": "2026-11-16T14:20:00.000Z"
+        }
+      ],
+      "personalNotes": "Rohan and Meera, thank you for caring for every detail with calm grace. Please do not overspend on elaborate rituals; let our family gather over warm filter coffee and share happy stories on the 13th day.",
+      "nominee": {
+        "name": "Rohan Sharma",
+        "relation": "Son",
+        "phone": "+91 98204 77812",
+        "email": "rohan.sharma@family.demo",
+        "accessCode": "LC-4829"
+      },
+      "checklistProgress": {
+        "Obtain medical certificate of cause of death & municipal NOC": true,
+        "Contact assigned Pandit / Vedic priest and confirm auspicious timing": false,
+        "Coordinate with verified Funeral Agency for antim sanskar kit & wooden bier": false,
+        "Arrange hearse transport to designated crematorium / electric pyre": false,
+        "Prepare white cotton cloth, sandalwood, ghee, and marigold garlands": false,
+        "Schedule Asthi Visarjan & 13th-day Terahvin prayer gathering": false
+      },
+      "createdAt": "2026-11-12T10:00:00.000Z",
+      "updatedAt": "2026-12-08T10:54:14.844Z",
+      "plannerEmail": "ananya.sharma@legacycare.demo",
+      "syncServiceRequests": false
+    },
+    {
+      "id": "plan-103",
+      "plannerUserId": "user-planner-1",
+      "status": "Draft",
+      "fullName": "Vikram Malhotra (Father Plan)",
+      "dateOfBirth": "1948-01-27",
+      "city": "Bengaluru",
+      "preferredLocation": "Ulsoor Gurdwara Sahib & Kalpalli Crematorium",
+      "dispositionPreference": "Cremation",
+      "emergencyContact": "Ananya Sharma — +91 98201 44210",
+      "ritualType": "Sikh",
+      "clergyPreference": "Granthi Bhai Harjinder Singh",
+      "clergyContact": "+91 98452 11908",
+      "musicPreferences": "Shabad Kirtan — Asa Di Vaar and Kirtan Sohila.",
+      "prayersAndReadings": "Sukhmani Sahib Path followed by Ardas.",
+      "customsAndInstructions": "Simple Karah Parshad distribution and Langar sponsorship at the Gurdwara.",
+      "dressCodeOrTheme": "White modest attire with head coverings",
+      "selectedProviders": {
+        "agencyId": "prov-1",
+        "agencyServiceId": "srv-102"
+      },
+      "estimatedBudget": 27000,
+      "contingencyAllowance": 5000,
+      "documents": [],
+      "personalNotes": "Draft prepared together with Dad during family discussion.",
+      "nominee": {
+        "name": "Rohan Sharma",
+        "relation": "Grandson",
+        "phone": "+91 98204 77812",
+        "email": "rohan.sharma@family.demo",
+        "accessCode": "LC-9051"
+      },
+      "checklistProgress": {},
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-04T18:00:00.000Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-1",
+      "planId": "plan-101",
+      "planHolderName": "Ananya Sharma",
+      "plannerEmail": "ananya.sharma@legacycare.demo",
+      "providerId": "prov-1",
+      "providerName": "Shanti Memorial Services",
+      "category": "Funeral Agency",
+      "serviceName": "Complete Antyesti Dignity Package",
+      "quotedPrice": 28000,
+      "preferredLocation": "Wilson Garden Electric Crematorium & Home Prayer Hall, Indiranagar",
+      "ritualType": "Hindu",
+      "notes": "Advance pre-arrangement standby; jasmine & tulsi requested.",
+      "status": "Confirmed",
+      "createdAt": "2026-11-28T10:00:00.000Z",
+      "updatedAt": "2026-11-29T14:00:00.000Z"
+    },
+    {
+      "id": "req-2",
+      "planId": "plan-101",
+      "planHolderName": "Ananya Sharma",
+      "plannerEmail": "ananya.sharma@legacycare.demo",
+      "providerId": "prov-3",
+      "providerName": "Serene Journey Hearse & Mobility",
+      "category": "Transportation",
+      "serviceName": "Dignified Floral Hearse Coach",
+      "quotedPrice": 8500,
+      "preferredLocation": "Wilson Garden Electric Crematorium, Bengaluru",
+      "ritualType": "Hindu",
+      "notes": "Priority dispatch standby for Indiranagar residence.",
+      "status": "Pending",
+      "createdAt": "2026-12-01T15:45:00.000Z",
+      "updatedAt": "2026-12-01T15:45:00.000Z"
+    },
+    {
+      "id": "req-3",
+      "planId": "plan-101",
+      "planHolderName": "Ananya Sharma",
+      "plannerEmail": "ananya.sharma@legacycare.demo",
+      "providerId": "prov-4",
+      "providerName": "Prana Floral & Mandap Decor",
+      "category": "Flowers & Decor",
+      "serviceName": "Ivory & Jasmine Portrait Garland Suite",
+      "quotedPrice": 7500,
+      "preferredLocation": "Indiranagar Prayer Hall, Bengaluru",
+      "ritualType": "Hindu",
+      "notes": "Zero plastic wrapping; fresh white jasmine & tulsi only.",
+      "status": "Pending",
+      "createdAt": "2026-12-01T15:45:00.000Z",
+      "updatedAt": "2026-12-01T15:45:00.000Z"
+    },
+    {
+      "id": "req-5",
+      "planId": "plan-103",
+      "planHolderName": "Vikram Malhotra (Father Plan)",
+      "plannerEmail": "ananya.sharma@legacycare.demo",
+      "providerId": "prov-1",
+      "providerName": "Shanti Memorial Services",
+      "category": "Funeral Agency",
+      "serviceName": "Multi-Faith Memorial Coordination",
+      "quotedPrice": 22000,
+      "preferredLocation": "Ulsoor Gurdwara Sahib & Kalpalli Crematorium",
+      "ritualType": "Sikh",
+      "notes": "Pre-planning inquiry for Gurdwara coordination.",
+      "status": "Pending",
+      "createdAt": "2026-12-04T18:05:00.000Z",
+      "updatedAt": "2026-12-04T18:05:00.000Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-mxel9tyh-zll2",
+      "timestamp": "2026-12-08T11:01:24.324Z",
+      "severity": "Info",
+      "category": "Verification",
+      "actor": "Dr. Kavita Nair (Admin)",
+      "message": "Approved & verified provider \"Lotus Heritage Hearse Co.\" (Transportation).",
+      "resolved": true
+    },
+    {
+      "id": "log-mxel9ri0-mmrh",
+      "timestamp": "2026-12-08T11:01:21.139Z",
+      "severity": "Info",
+      "category": "Verification",
+      "actor": "Dr. Kavita Nair (Admin)",
+      "message": "Approved & verified provider \"Al-Noor Janazah Guild\" (Funeral Agency).",
+      "resolved": true
+    },
+    {
+      "id": "log-1",
+      "timestamp": "2026-12-06T09:15:00.000Z",
+      "severity": "Escalation",
+      "category": "Verification",
+      "actor": "Compliance Queue",
+      "message": "Al-Noor Janazah Guild registration awaiting municipal license & hygiene certificate verification (>48h).",
+      "resolved": true
+    },
+    {
+      "id": "log-2",
+      "timestamp": "2026-12-05T14:22:00.000Z",
+      "severity": "Warning",
+      "category": "Provider SLA",
+      "actor": "SLA Monitor",
+      "message": "2 standby service requests for Plan #plan-101 (Transport & Floral) pending provider confirmation.",
+      "resolved": true
+    },
+    {
+      "id": "log-3",
+      "timestamp": "2026-12-03T11:25:00.000Z",
+      "severity": "Info",
+      "category": "Plan Compliance",
+      "actor": "David Chen",
+      "message": "Advance Plan #plan-102 finalized and encrypted nominee access code LC-7315 issued.",
+      "resolved": true
+    },
+    {
+      "id": "log-4",
+      "timestamp": "2026-11-29T14:05:00.000Z",
+      "severity": "Info",
+      "category": "Data Privacy",
+      "actor": "Dr. Kavita Nair",
+      "message": "Quarterly nominee access-code audit passed with zero unauthorized lookups.",
+      "resolved": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf8f4;
+  --foreground: #2b3540;
+  --surface: #ffffff;
+  --surface-muted: #f3efe6;
+  --border-warm: #e4ded3;
+  --sage-700: #3d5746;
+  --sage-600: #4f6f5b;
+  --sage-100: #e9efea;
+  --slate-600: #52606d;
+  --font-sans-body: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif-heading: Georgia, Cambria, 'Times New Roman', Times, serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans-body), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-heading), ui-serif, Georgia, serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-serif-display {
+  font-family: var(--font-serif-heading), ui-serif, Georgia, serif;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1f2933 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-container {
+    box-shadow: none !important;
+    border: 1px solid #d9d4ca !important;
+    margin: 0 !important;
+    padding: 16px !important;
+  }
+}
